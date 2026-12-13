@@ -18,7 +18,8 @@ fi
 rm -f "$_tmp_probe"
 unset _tmp_probe
 # shellcheck disable=SC2034 # $CFLAGS is read by later fragments
-CFLAGS="-I$WORKSPACE/include -Wno-int-conversion"
+CFLAGS="-I$WORKSPACE/include -march=native -mtune=native -Ofast -ffast-math -pipe"
+CXXFLAGS="-I$WORKSPACE/include -march=native -mtune=native -Ofast -Wno-error=maybe-uninitialized -ffast-math -pipe"
 # shellcheck disable=SC2034 # $LDFLAGS is read by later fragments
 LDFLAGS="-L$WORKSPACE/lib"
 # shellcheck disable=SC2034 # $LDEXEFLAGS is read by later fragments
