@@ -1,7 +1,11 @@
-packages
-workspace
+/packages
+/workspace
+/build.log
 .idea
-linux
-.artifacts
-build
+/linux
+/.artifacts
+/build
 full-static-test.dockerfile
+.DS_Store
+docs
+plans
